@@ -1,1 +1,1 @@
-[moodrain.cn]("https://moodrain.cn")
+moodrain.cn
