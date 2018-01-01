@@ -32,7 +32,7 @@ What's more, if you have a look at muyu.bat or muyu.sh, you will know what to do
 
 In fact, muyujson command should be the most useful, which make you get config in anyplace. If you need more, there are other prepared commands. Hope it make your work easier.
 
-### OSS Comand
+### OSS Comands
 
 ```
 php muyu osslist [path]
@@ -46,7 +46,7 @@ php muyu ossdel file
 * if skip the **to** param, the to will be the same as **from**
 * you can add **-f** to do these commands by force
 
-### FTP Command
+### FTP Commands
 
 ```
 php muyu ftplist [path]
@@ -60,7 +60,7 @@ php muyu ftprmdir dir
 * if skip **to** param, it will be the same as **from**
 * when rmdir by force will try to rm the whole dir even if it is not empty
 
-### Mail Command
+### Mail Commands
 
 ```
 php muyu maillist day
