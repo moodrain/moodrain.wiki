@@ -32,7 +32,7 @@ What's more, if you have a look at muyu.bat or muyu.sh, you will know what to do
 
 In fact, muyujson command should be the most useful, which make you get config in anyplace. If you need more, there are other prepared commands. Hope it make your work easier.
 
-### OSS Comands
+### OSS Commands
 
 ```
 php muyu osslist [path]
